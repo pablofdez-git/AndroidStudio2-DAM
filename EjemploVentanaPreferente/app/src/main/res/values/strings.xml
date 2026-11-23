@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">EjemploVentanaPreferente</string>
+    <string-array name="valores">
+        <item>Rojo</item>
+        <item>Verde</item>
+    </string-array>
+
+    <string-array name="referencias">
+        <item>color_rojo</item>
+        <item>color_verde</item>
+    </string-array>
+</resources>

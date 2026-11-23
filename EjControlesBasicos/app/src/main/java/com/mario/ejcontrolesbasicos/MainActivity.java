@@ -34,7 +34,7 @@ import androidx.core.graphics.Insets;
 import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowInsetsCompat;
 
-public class MainActivity extends AppCompatActivity {
+public class MainActivity extends AppCompatActivity implements CompoundButton.OnCheckedChangeListener {
 
     AutoCompleteTextView ciudades;
     MultiAutoCompleteTextView material;
@@ -77,6 +77,10 @@ public class MainActivity extends AppCompatActivity {
         etTelefono = findViewById(R.id.etTelefono);
         etPassword = findViewById(R.id.etContrasenia);
         etResumen = findViewById(R.id.etTextoMulti);
+
+        tbRuta.setOnCheckedChangeListener(this);
+        checkBox.setOnCheckedChangeListener(this);
+        switch1.setOnCheckedChangeListener(this);
 
 
         // Adaptador AutoCompleteTextView
@@ -132,6 +136,7 @@ public class MainActivity extends AppCompatActivity {
         material.setTokenizer(new MultiAutoCompleteTextView.CommaTokenizer()); // Añade la coma como separador
 
         //Escuchador del toggleButton
+        /*
         tbRuta.setOnCheckedChangeListener(new CompoundButton.OnCheckedChangeListener() {
             @Override
             public void onCheckedChanged(@NonNull CompoundButton buttonView, boolean isChecked) {
@@ -145,6 +150,7 @@ public class MainActivity extends AppCompatActivity {
                 }
             }
         });
+        */
 
         // Escuchador del editText
 
@@ -231,6 +237,7 @@ public class MainActivity extends AppCompatActivity {
         });
 
         //escuchador del checkBox
+        /*
         checkBox.setOnCheckedChangeListener(new CompoundButton.OnCheckedChangeListener() {
             @Override
             public void onCheckedChanged(@NonNull CompoundButton checkbox, boolean isChecked) {
@@ -239,8 +246,10 @@ public class MainActivity extends AppCompatActivity {
                 }
             }
         });
+        */
 
         // escuchador del switch
+        /*
         switch1.setOnCheckedChangeListener(new CompoundButton.OnCheckedChangeListener() {
             @Override
             public void onCheckedChanged(@NonNull CompoundButton varswitch, boolean pulsado) {
@@ -256,6 +265,7 @@ public class MainActivity extends AppCompatActivity {
                 }
             }
         });
+         */
 
         float puntuacion = ratingBar.getRating();
         // escuchador de la ratingBar
@@ -316,5 +326,35 @@ public class MainActivity extends AppCompatActivity {
         }else if (etPassword.length() == 0) {
             Toast.makeText(MainActivity.this, "Campo Contraseña Vacio", Toast.LENGTH_SHORT).show();
         }
+    }
+
+    @Override
+    public void onCheckedChanged(@NonNull CompoundButton buttonView, boolean isChecked) {
+
+        if(R.id.toggleButton == buttonView.getId()){
+            if(isChecked){
+                Toast.makeText(MainActivity.this, "Con guía de la tienda", Toast.LENGTH_SHORT).show();
+            }else{
+                Toast.makeText(MainActivity.this, "Sin guía", Toast.LENGTH_SHORT).show();
+            }
+        }else if (R.id.checkBox == buttonView.getId()){
+            if(isChecked){
+                Toast.makeText(MainActivity.this, "Botón pulsado", Toast.LENGTH_LONG).show();
+            }
+        }else if(R.id.switch1 == buttonView.getId()){
+            View v =findViewById(R.id.main);
+
+            if(isChecked){
+                v.setBackgroundColor(Color.GREEN);
+                buttonView.setBackgroundColor(Color.RED);
+            }else{
+                v.setBackgroundColor(Color.BLUE);
+                buttonView.setBackgroundColor(Color.YELLOW);
+            }
+        }
+
+
+
+
     }
 }

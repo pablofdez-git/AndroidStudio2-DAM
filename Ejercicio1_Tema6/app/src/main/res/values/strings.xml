@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Ejercicio1_Tema6</string>
+    
+    <string-array name="valores">
+        <item>WINDOWS</item>
+        <item>LINUX</item>
+        <item>IOS</item>
+    </string-array>
+    
+    <string-array name="referencias">
+        <item>sist_windows</item>
+        <item>sist_linux</item>
+        <item>sist_ios</item>
+    </string-array>
+</resources>

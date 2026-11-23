@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/itMayus"
+        android:title="Mayusculas" />
+    <item
+        android:id="@+id/itMinus"
+        android:title="Minusculas" />
+    <item
+        android:id="@+id/itColor"
+        android:title="Color" />
+</menu>

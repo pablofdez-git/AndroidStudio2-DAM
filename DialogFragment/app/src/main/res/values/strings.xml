@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">DialogFragment</string>
+    <string name="textView">Estado: Cuenta activa</string>
+    <string name="mBtn">Eliminar Cuenta</string>
+    <string name="positivo">Eliminar</string>
+    <string name="negativo">Cancelar</string>
+</resources>
