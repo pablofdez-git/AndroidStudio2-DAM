@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">PabloFernandez_GenerarPDF</string>
+    <string name="titulo">FORMULARIO</string>
+    <string name="nombre">Nombre</string>
+    <string name="email">Email</string>
+    <string name="telefono">Telefono</string>
+    <string name="Direccion">Direccion</string>
+    <string name="btnGenerar">Generar PDF</string>
+</resources>

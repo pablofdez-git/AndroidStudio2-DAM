@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <PreferenceCategory android:title="Categoria 1">
+
+        <CheckBoxPreference
+            android:defaultValue="false"
+            android:key="check_box_preference_1"
+            android:title="TEXTO SISTEMA OPERATIVO" />
+    </PreferenceCategory>
+    <PreferenceCategory android:title="Categoria 2">
+        <ListPreference
+            android:defaultValue="1"
+            android:entries="@array/valores"
+            android:entryValues="@array/referencias"
+            android:key="list_preference_1"
+            android:title="SISTEMA OPERATIVO" />
+    </PreferenceCategory>
+</PreferenceScreen>

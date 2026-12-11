@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">PabloFernandez_Examen2</string>
+    <string name="SAFA_Yelmo">SAFA Yelmo Experience: Reserva de entradas</string>
+    <string name="seleccionarDia">Selección día</string>
+    <string name="seleccionHora">Selección hora</string>
+    <string name="Cantidad">Cantidad</string>
+    <string name="Nombre">Nombre</string>
+    <string name="Apellidos">Apellidos</string>
+    <string name="comentarios">Comentarios</string>
+</resources>

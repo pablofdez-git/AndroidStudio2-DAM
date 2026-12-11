@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <PreferenceCategory android:title="Cambiar tamaño Letra">
+
+        <EditTextPreference
+            android:defaultValue="12"
+            android:inputType="number"
+            android:key="tamanio_letra"
+            android:selectAllOnFocus="true"
+            android:singleLine="true"
+            android:summary="Al pulsar se pedira el valor nuevo de tamaño de letra"
+            android:title="cambiar el tamaño de la letra" />
+    </PreferenceCategory>
+    <PreferenceCategory android:title="Fuente">
+
+        <CheckBoxPreference
+            android:defaultValue="false"
+            android:key="check_negrita"
+            android:summary="Cambiar el estilo de la fuente a negrita"
+            android:title="Negrita" />
+        <CheckBoxPreference
+            android:defaultValue="false"
+            android:key="check_cursiva"
+            android:summary="Cambiar el estilo de la fuente a cursiva"
+            android:title="Cursiva" />
+    </PreferenceCategory>
+    <PreferenceCategory android:title="Color letra">
+
+        <ListPreference
+            android:defaultValue="1"
+            android:entries="@array/valores"
+            android:entryValues="@array/referencias"
+            android:key="list_colores"
+            android:title="Cambiar colo letra" />
+    </PreferenceCategory>
+</PreferenceScreen>

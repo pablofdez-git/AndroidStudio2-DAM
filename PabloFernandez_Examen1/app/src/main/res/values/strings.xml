@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">PabloFernandez_Examen1</string>
+    <string name="bienvenida">Bienvenido a SafaApp</string>
+    <string name="oferta">Oferta educativa</string>
+    <string name="sugerencias">Buzon de sugerencias</string>
+    <string name="email">Email</string>
+    <string name="web">Web</string>
+    <string name="ciclos">Ciclos de Grado Medio y Superior</string>
+
+    <string name="formulario">Formulario de Contacto</string>
+    <string name="nombre">Nombre Completo:</string>
+    <string name="emailForm">Email:</string>
+    <string name="tlf">Telefono:</string>
+    <string name="direccion">Direccion:</string>
+    <string name="profesion">Profesion:</string>
+
+</resources>
