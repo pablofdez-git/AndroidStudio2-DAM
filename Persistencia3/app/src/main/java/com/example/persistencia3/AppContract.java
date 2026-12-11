@@ -1,6 +1,6 @@
 package com.example.persistencia3;
 
-public class AppContract {
+public class    AppContract {
 
     private AppContract() {
     }

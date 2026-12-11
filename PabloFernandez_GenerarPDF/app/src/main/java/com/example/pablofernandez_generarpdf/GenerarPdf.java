@@ -15,35 +15,34 @@ import java.io.File;
 import java.io.FileOutputStream;
 import java.io.OutputStream;
 
-//& Clase utilitaria encargada de construir el documento PDF y guardarlo en la carpeta de Descargas
 public class GenerarPdf {
-    
-    //& Genera el archivo PDF con los datos del formulario según la versión del sistema operativo
+
     public static boolean generarPdf(Context context, DatosFormulario datos){
         try {
-            String nombreArchivo = "formulario.pdf";
+            String nombreArchivo = "documento.pdf";            //Prueba 1: "Fernandez_MediaStore.pdf" y para la Prueba 2: "Fernandez_VersionCodes.pdf"
             OutputStream fos;
+            //Document documento = new Document();
+            //documento.open();
 
-            //& Android 10 (API 29+) usa Scoped Storage: se insertan metadatos en MediaStore para escribir en Descargas sin requerir permisos especiales
             if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q) {
                 ContentValues valores = new ContentValues();
                 valores.put(MediaStore.MediaColumns.DISPLAY_NAME, nombreArchivo);
-                valores.put(MediaStore.MediaColumns.RELATIVE_PATH, Environment.DIRECTORY_DOWNLOADS);
+                valores.put(MediaStore.MediaColumns.RELATIVE_PATH, Environment.DIRECTORY_DOWNLOADS);            //Se cambiaria el Enviroment.DIRECTORY_DOCUMENTS
                 Uri uri = context.getContentResolver().insert(MediaStore.Downloads.EXTERNAL_CONTENT_URI, valores);
                 fos = context.getContentResolver().openOutputStream(uri);
+                //documento.add(new Paragraph("Generado mediante: MediaStore"));        Se añade esta linea para la Prueba 1
             } else {
-                //& Android 9 o inferior: usa la ruta física directa a la carpeta de Descargas mediante FileOutputStream
-                File dir = Environment.getExternalStoragePublicDirectory(Environment.DIRECTORY_DOWNLOADS);
+                File dir = Environment.getExternalStoragePublicDirectory(Environment.DIRECTORY_DOWNLOADS);      //Se cambiaria el Enviroment.DIRECTORY_DOCUMENTS
                 File archivo = new File(dir, nombreArchivo);
                 fos = new FileOutputStream(archivo);
+                //documento.add(new Paragraph("Generado mediante: FileOutputStream")); Se añade esta linea para la Prueba 2
             }
 
-            //& Construye el documento iText y lo vincula con el flujo de salida (OutputStream)
             Document documento = new Document();
-            PdfWriter.getInstance(documento, fos);
             documento.open();
-            
-            //& Escribe las secciones y datos del formulario dentro del documento PDF
+
+            PdfWriter.getInstance(documento, fos);
+
             documento.add(new Paragraph("FORMULARIO"));
             documento.add(new Paragraph(" "));
             documento.add(new Paragraph("DATOS PERSONALES"));
@@ -53,8 +52,7 @@ public class GenerarPdf {
             documento.add(new Paragraph("Email: " + datos.getEmail()));
             documento.add(new Paragraph("Teléfono: " + datos.getTelefono()));
             documento.add(new Paragraph("Dirección: " + datos.getDireccion()));
-            
-            //& Finaliza la estructura del PDF y guarda el archivo en disco
+
             documento.close();
 
             return true;
