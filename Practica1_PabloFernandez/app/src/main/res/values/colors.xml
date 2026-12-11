@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="niebla">#FFEEF1E6</color>
+    <color name="noche_musgo">#FF1E2B25</color>
+    <color name="musgo">#FF5A6B2F</color>
+    <color name="laguna">#FF0B7A75</color>
+    <color name="escaramujo">#FFA6312F</color>
+    <color name="miel">#FF9A6700</color>
+    <color name="granito">#FF6B6258</color>
+</resources>

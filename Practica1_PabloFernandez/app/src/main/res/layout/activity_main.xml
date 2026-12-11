@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="24dp"
+    android:background="@color/niebla">
+
+    <TextView
+        android:id="@+id/tvMensaje"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/bienvenida"
+        android:fontFamily="@font/quicksand"
+        android:textColor="@color/noche_musgo"
+        android:textSize="22sp"
+        android:layout_marginBottom="32dp" />
+
+    <Button
+        android:id="@+id/btnEmail"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/btn_enviar_email"
+        android:fontFamily="@font/quicksand"
+        android:textColor="@color/white"
+        android:backgroundTint="@color/laguna"
+        android:layout_marginBottom="12dp" />
+
+    <Button
+        android:id="@+id/btnLlamar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/btn_llamar"
+        android:fontFamily="@font/quicksand"
+        android:textColor="@color/white"
+        android:backgroundTint="@color/musgo"
+        android:layout_marginBottom="12dp" />
+
+    <Button
+        android:id="@+id/btnCompartir"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/btn_compartir"
+        android:fontFamily="@font/quicksand"
+        android:textColor="@color/white"
+        android:backgroundTint="@color/escaramujo"
+        android:layout_marginBottom="12dp" />
+
+    <Button
+        android:id="@+id/btnEvento"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/btn_crear_evento"
+        android:fontFamily="@font/quicksand"
+        android:textColor="@color/white"
+        android:backgroundTint="@color/miel"
+        android:layout_marginBottom="12dp" />
+
+    <Button
+        android:id="@+id/btnActionView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/btn_action_view"
+        android:fontFamily="@font/quicksand"
+        android:textColor="@color/white"
+        android:backgroundTint="@color/granito" />
+</LinearLayout>

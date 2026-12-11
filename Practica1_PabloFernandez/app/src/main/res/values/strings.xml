@@ -1,0 +1,37 @@
+<resources>
+    <string name="app_name">Practica1_PabloFernandez</string>
+
+    <!-- Splash -->
+    <string name="splash_cargando">Cargando…</string>
+
+    <!-- Main -->
+    <string name="bienvenida">Bienvenido a Practica1</string>
+    <string name="btn_enviar_email">Enviar email</string>
+    <string name="btn_llamar">Llamar</string>
+    <string name="btn_compartir">Compartir texto</string>
+    <string name="btn_crear_evento">Crear evento</string>
+    <string name="btn_action_view">Action View</string>
+    <string name="telefono_llamar">tel:748802657</string>
+    <string name="texto_compartir">¡Practica1!</string>
+    <string name="titulo_selector">Compartir con…</string>
+    <string name="evento_titulo">Entrega Práctica 1</string>
+    <string name="evento_ubicacion">SAFA Valladolid</string>
+
+    <!-- Email -->
+    <string name="desc_imagen_email">Icono de correo</string>
+    <string name="label_nombre">Nombre</string>
+    <string name="label_apellido">Apellido</string>
+    <string name="label_motivo">Motivo de contacto</string>
+    <string name="check_urgente">Marcar como urgente</string>
+    <string name="check_respuesta">Solicito respuesta</string>
+    <string name="btn_enviar">Enviar</string>
+    <string name="btn_inicio">Ir al inicio</string>
+    <string name="email_confirmacion">Email preparado correctamente</string>
+
+    <!-- Action View -->
+    <string name="titulo_action_view">Intents implícitos</string>
+    <string name="btn_ver_mapa">Ver en el mapa</string>
+    <string name="btn_abrir_web">Abrir página web</string>
+    <string name="uri_mapa">geo:0,0?q=Valladolid</string>
+    <string name="uri_web">https://www.fpsafavalladolid.com/</string>
+</resources>

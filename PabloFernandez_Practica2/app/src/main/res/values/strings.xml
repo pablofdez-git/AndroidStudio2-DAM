@@ -1,0 +1,54 @@
+<resources>
+    <string name="app_name">PabloFernandez_Practica2</string>
+    <string name="titulo">¡Haz tu Pedido de Pizza!</string>
+    <string name="hint_email">Correo de cliente</string>
+    <string name="hint_password">Contraseña</string>
+    <string name="hint_ciudad">Ciudad de entrega</string>
+    <string name="recordar">Recordar mi dirección</string>
+    <string name="entrar">Entrar a la carta</string>
+
+    <string-array name="ciudades">
+        <item>Madrid</item>
+        <item>Barcelona</item>
+        <item>Valencia</item>
+        <item>Sevilla</item>
+    </string-array>
+
+    <string name="paso1">Paso 1 de 3: Configura tu Pizza</string>
+    <string name="selecciona_masa">Selecciona la Masa:</string>
+    <string name="tamano">Tamaño:</string>
+    <string name="mediana">Mediana (8.00€)</string>
+    <string name="familiar">Familiar (12.00€)</string>
+    <string name="extras">Ingredientes Extra (+1.50€ c/u):</string>
+    <string name="extra_queso">Extra Queso</string>
+    <string name="bacon">Bacon Crispy</string>
+    <string name="continuar">Continuar al resumen</string>
+
+    <string-array name="masas">
+        <item>Masa Tradicional Italiana</item>
+        <item>Masa Fina y Crujiente</item>
+        <item>Masa Rellena de Queso</item>
+    </string-array>
+
+    <string name="paso2">Paso 2 de 3: Resumen y Forma de Entrega</string>
+    <string name="modo_entrega">Modo de Entrega:</string>
+    <string name="recogida">Recogida en local (GRATIS)</string>
+    <string name="envio">Envío a domicilio (+2.00€)</string>
+    <string name="consulta_web">Consulta la ubicación y web de nuestra pizzería</string>
+    <string name="pagar">Aplicar descuentos y pagar</string>
+
+    <string name="paso3">Paso 3 de 3: Cupones y Valoración Final</string>
+    <string name="cupones">Aplicar Cupones de Descuento (separados por coma):</string>
+    <string name="hint_cupones">Ej: 2x1Martes, EnvioGratis...</string>
+    <string name="notas">Notas para el repartidor (presiona Buscar en teclado):</string>
+    <string name="hint_notas">Ej: Sin timbre, llamar por teléfono...</string>
+    <string name="valora">Valora tu experiencia con la App:</string>
+    <string name="confirmar">Confirmar pago y finalizar</string>
+
+    <string-array name="cupones">
+        <item>2x1Martes</item>
+        <item>EnvioGratis</item>
+        <item>DescuentoEstudiante</item>
+        <item>FamiliaNumerosa</item>
+    </string-array>
+</resources>
