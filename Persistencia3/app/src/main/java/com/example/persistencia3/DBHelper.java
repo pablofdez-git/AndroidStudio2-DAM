@@ -3,6 +3,7 @@ package com.example.persistencia3;
 import android.content.Context;
 import android.database.sqlite.SQLiteDatabase;
 import android.database.sqlite.SQLiteOpenHelper;
+import android.util.Log;
 
 public class DBHelper extends SQLiteOpenHelper {
 
@@ -31,12 +32,11 @@ public class DBHelper extends SQLiteOpenHelper {
     //Metodo que se ejecuta cuando se abre la base de datos por primera vez y todavia no existe
     @Override
     public void onCreate(SQLiteDatabase db) {
-        db.execSQL(AppContract.CategoriaEntry.TABLE_CREATE);
         db.execSQL(AppContract.ProductoEntry.TABLE_CREATE_PRODUCTO);
-
+        Log.i("Prueba", AppContract.ProductoEntry.TABLE_CREATE_PRODUCTO);
         db.execSQL("INSERT INTO " + AppContract.ProductoEntry.TABLE_NAME_PRODUCTO +
                 " (" + AppContract.ProductoEntry.COLUMN_NAME_PRODUCTO + ", " +
-                AppContract.ProductoEntry.COLUMN_IMAGEN_PRODUCTO + ") VALUES ('VELAZQUEZ', 'VELAZQUEZ')");
+                AppContract.ProductoEntry.COLUMN_IMAGEN_PRODUCTO + ") VALUES ('VELAZQUEZ', 'velazquez')");
 
 
     }
@@ -44,8 +44,8 @@ public class DBHelper extends SQLiteOpenHelper {
     //Metodo que se ejecuta cuando aumentas la version de la base de datos(para actualizarla)
     @Override
     public void onUpgrade(SQLiteDatabase db, int oldVersion, int newVersion) {
-        db.execSQL(AppContract.CategoriaEntry.SQL_DELETE);
         db.execSQL(AppContract.ProductoEntry.SQL_DELETE_PRODUCTO);
+        Log.i("Prueba",AppContract.ProductoEntry.SQL_DELETE_PRODUCTO);
         onCreate(db);
     }
 }

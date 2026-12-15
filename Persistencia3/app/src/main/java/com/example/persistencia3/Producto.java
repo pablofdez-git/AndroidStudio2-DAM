@@ -10,22 +10,13 @@ public class Producto {
     int categoriaID;
     String imagen;
 
-    public Producto(int id, String imagen, int categoriaID, double precio, String nombre) {
-        this.id = id;
-        this.imagen = imagen;
-        this.categoriaID = categoriaID;
-        this.precio = precio;
-        this.nombre = nombre;
-    }
-
-    public Producto(String nombre, double precio, int categoriaID, String imagen) {
-        this.nombre = nombre;
-        this.precio = precio;
-        this.categoriaID = categoriaID;
-        this.imagen = imagen;
-    }
-
     public Producto() {
+    }
+
+    public Producto(int id, String nombreProducto, String imagen) {
+        this.id = id;
+        this.nombre = nombreProducto;
+        this.imagen = imagen;
     }
 
     public int getId() {
@@ -44,21 +35,7 @@ public class Producto {
         this.nombre = nombre;
     }
 
-    public double getPrecio() {
-        return precio;
-    }
 
-    public void setPrecio(double precio) {
-        this.precio = precio;
-    }
-
-    public int getCategoriaID() {
-        return categoriaID;
-    }
-
-    public void setCategoriaID(int categoriaID) {
-        this.categoriaID = categoriaID;
-    }
 
     public String getImagen() {
         return imagen;
