@@ -34,8 +34,14 @@ public class DBHelper extends SQLiteOpenHelper {
         db.execSQL(AppContract.ProductoEntry.TABLE_CREATE);
         db.execSQL(AppContract.ImagenProductoEntry.TABLE_CREATE);
 
-        db.execSQL("INSERT INTO "+AppContract.UsuarioEntry.TABLE_NAME + " (" + AppContract.ProductoEntry.COLUMN_ID + ", "
-                +);
+        db.execSQL("INSERT INTO "+AppContract.UsuarioEntry.TABLE_NAME + " (" + AppContract.UsuarioEntry.COLUMN_ID + ", "
+                + AppContract.UsuarioEntry.COLUMN_NAME + ", " + AppContract.UsuarioEntry.COLUMN_PASSWORD + ", "
+                + AppContract.UsuarioEntry.COLUMN_LOGO + ") VALUES (1, 'admin', 'admin', 1)");
+        db.execSQL("INSERT INTO " + AppContract.UsuarioEntry.TABLE_NAME + " (" + AppContract.UsuarioEntry.COLUMN_ID + ", "
+                + AppContract.UsuarioEntry.COLUMN_NAME + ", " + AppContract.UsuarioEntry.COLUMN_PASSWORD + ", "
+                + AppContract.UsuarioEntry.COLUMN_LOGO + ") VALUES (2, 'user', '1234', 2)");
+
+
     }
 
     @Override

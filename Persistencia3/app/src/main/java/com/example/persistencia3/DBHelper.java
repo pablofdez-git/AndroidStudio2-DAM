@@ -33,7 +33,7 @@ public class DBHelper extends SQLiteOpenHelper {
     @Override
     public void onCreate(SQLiteDatabase db) {
         db.execSQL(AppContract.ProductoEntry.TABLE_CREATE_PRODUCTO);
-        Log.i("Prueba", AppContract.ProductoEntry.TABLE_CREATE_PRODUCTO);
+        //Log.i("Prueba", AppContract.ProductoEntry.TABLE_CREATE_PRODUCTO);
         db.execSQL("INSERT INTO " + AppContract.ProductoEntry.TABLE_NAME_PRODUCTO +
                 " (" + AppContract.ProductoEntry.COLUMN_NAME_PRODUCTO + ", " +
                 AppContract.ProductoEntry.COLUMN_IMAGEN_PRODUCTO + ") VALUES ('VELAZQUEZ', 'velazquez')");
@@ -45,7 +45,7 @@ public class DBHelper extends SQLiteOpenHelper {
     @Override
     public void onUpgrade(SQLiteDatabase db, int oldVersion, int newVersion) {
         db.execSQL(AppContract.ProductoEntry.SQL_DELETE_PRODUCTO);
-        Log.i("Prueba",AppContract.ProductoEntry.SQL_DELETE_PRODUCTO);
+        //Log.i("Prueba",AppContract.ProductoEntry.SQL_DELETE_PRODUCTO);
         onCreate(db);
     }
 }
