@@ -1,4 +1,4 @@
-package com.example.spinnerviewpersonalizado;
+package com.example.spinnerviewpersonalizado.modelos;
 
 public class Usuario {
 

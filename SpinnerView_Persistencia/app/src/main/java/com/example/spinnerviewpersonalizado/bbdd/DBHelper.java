@@ -1,4 +1,4 @@
-package com.example.spinnerviewpersonalizado;
+package com.example.spinnerviewpersonalizado.bbdd;
 
 import android.content.ContentValues;
 import android.content.Context;
@@ -7,10 +7,9 @@ import android.database.sqlite.SQLiteOpenHelper;
 import android.graphics.Bitmap;
 import android.graphics.BitmapFactory;
 
-import androidx.annotation.Nullable;
+import com.example.spinnerviewpersonalizado.R;
 
 import java.io.ByteArrayOutputStream;
-import java.net.ConnectException;
 
 public class DBHelper extends SQLiteOpenHelper {
 

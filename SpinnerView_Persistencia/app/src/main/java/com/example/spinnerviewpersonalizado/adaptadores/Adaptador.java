@@ -1,4 +1,4 @@
-package com.example.spinnerviewpersonalizado;
+package com.example.spinnerviewpersonalizado.adaptadores;
 
 import android.content.Context;
 import android.view.LayoutInflater;
@@ -7,6 +7,9 @@ import android.view.ViewGroup;
 import android.widget.BaseAdapter;
 import android.widget.ImageView;
 import android.widget.TextView;
+
+import com.example.spinnerviewpersonalizado.R;
+import com.example.spinnerviewpersonalizado.modelos.Producto;
 
 import java.util.List;
 
