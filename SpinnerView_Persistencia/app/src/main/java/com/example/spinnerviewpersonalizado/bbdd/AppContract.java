@@ -34,7 +34,7 @@ public class AppContract {
 
         public static final String TABLE_CREATE="CREATE TABLE " +TABLE_NAME+ "(" + COLUMN_ID+ " INTEGER PRIMARY KEY AUTOINCREMENT, " +COLUMN_NAME+ " TEXT NOT NULL, "
                 + COLUMN_DESCRIPCION + " TEXT NULL, " + COLUMN_PRECIO + " DOUBLE NOT NULL, " + COLUMN_RUTA + " TEXT, " + COLUMN_USUARIO_ID + " INTEGER NOT NULL DEFAULT 0, "
-                + COLUMN_IMAGEN_ID + " INTEGER, FOREIGN KEY (" + COLUMN_IMAGEN_ID + ") REFERENCES " +  ImagenProductoEntry.COLUMN_ID +")";
+                + COLUMN_IMAGEN_ID + " INTEGER, FOREIGN KEY (" + COLUMN_IMAGEN_ID + ") REFERENCES " + ImagenProductoEntry.TABLE_NAME + "(" + ImagenProductoEntry.COLUMN_ID + ") )";
         public static final String TABLE_DROP = "DROP TABLE IF EXISTS " + TABLE_NAME;
 
     }
