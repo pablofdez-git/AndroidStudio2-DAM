@@ -32,7 +32,7 @@ public class MainActivity extends AppCompatActivity {
         });
 
         spinner =findViewById(R.id.spLista);
-
+        /*
         List <Producto> listaProductos = new ArrayList<>();
         listaProductos.add(new Producto("Manzana", "Fruta roja y verde", 1.20, R.drawable.manzana));
         listaProductos.add(new Producto("Leche", "Entera 1L", 0.95, R.drawable.leche));
@@ -43,7 +43,7 @@ public class MainActivity extends AppCompatActivity {
         listaProductos.add(new Producto("Hamburguesa", "Hamburguesa de queso, lechuga y tomate", 5.20, R.drawable.hamburguesa));
 
         Adaptador adaptador = new Adaptador(MainActivity.this, listaProductos);
-        spinner.setAdapter(adaptador);
+        spinner.setAdapter(adaptador);*/
 
         spinner.setOnItemSelectedListener(new AdapterView.OnItemSelectedListener() {
             public void onItemSelected(AdapterView<?> parent, View view, int position, long id) {
