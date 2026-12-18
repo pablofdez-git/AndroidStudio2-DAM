@@ -13,14 +13,23 @@
         android:theme="@style/Theme.SpinnerViewPersonalizado">
         <activity
             android:name=".main.MainActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
+            android:name=".main.ActivityLogin"
             android:exported="true"
             android:windowSoftInputMode="adjustResize">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
-
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
+        <intent-filter>
+            <action android:name="android.intent.action.MAIN" />
+
+            <category android:name="android.intent.category.TRUE" />
+        </intent-filter>
     </application>
 
 </manifest>
