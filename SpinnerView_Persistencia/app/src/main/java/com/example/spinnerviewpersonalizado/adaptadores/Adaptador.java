@@ -44,6 +44,7 @@ public class Adaptador extends BaseAdapter {
 
     @Override
     public View getView(int position, View convertView, ViewGroup parent) {
+        /*
         convertView = inflate.inflate(R.layout.estilo_lista,null);
         ImageView imagen = convertView.findViewById(R.id.imageView);
         imagen.setImageResource(listaProductos.get(position).getImagenes());
@@ -52,7 +53,7 @@ public class Adaptador extends BaseAdapter {
         TextView tvDescripcion = convertView.findViewById(R.id.tvDescripcion);
         tvDescripcion.setText(listaProductos.get(position).getDescripcion());
         TextView tvPrecio = convertView.findViewById(R.id.tvPrecio);
-        //tvPrecio.setText listaProductos.get(position).getPrecio());
+        //tvPrecio.setText listaProductos.get(position).getPrecio());*/
         return convertView;
     }
 }
